@@ -6,6 +6,6 @@
 
 - I'm a Ph.D. student at the **Institute of Automation, Chinese Academy of Sciences (CASIA)**.
 - My research focuses on **long-video understanding** and **multimodal agents**.
-- I'm currently with **Tencent Hunyuan**. Previously, I interned with the **[Kling-Keye team](https://github.com/Kling-Keye)**.
+- I'm currently with **[Tencent Hunyuan](https://github.com/Tencent-Hunyuan)**. Previously, I interned with the **[Kling-Keye team](https://github.com/Kling-Keye)**.
 
 > **[Keye-VL-2.0](https://github.com/Kling-Keye/Keye)** — Active contributor, as credited in [Appendix B of the technical report](https://arxiv.org/html/2606.10651v1#A2).
